@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同桌h1v1_青春校园1v1剧情_沉浸式同桌互动</title>
+<meta name="description" content="同桌h1v1是面向青春校园题材的1v1剧情互动体验品牌，提供同桌对话剧情、角色档案、场景玩法与玩家投稿，让你在课堂与课桌之间重温专属的双人故事。">
+<meta name="keywords" content="同桌h1v1,1v1剧情,校园互动,青春故事,同桌陪伴,沉浸式剧情,角色档案">
+<meta name="author" content="同桌h1v1">
+<meta property="og:title" content="同桌h1v1_青春校园1v1剧情_沉浸式同桌互动">
+<meta property="og:description" content="同桌h1v1专注青春校园1v1剧情互动，角色档案、场景玩法、玩家投稿与常见问答一站呈现。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233a4f9f'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23fff' font-family='Arial'%3E同%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#3a4f9f;
+  --brand-2:#5d76d6;
+  --brand-3:#eef1fc;
+  --accent:#e0653c;
+  --accent-2:#f39a6b;
+  --ink:#1d2233;
+  --ink-2:#4a5169;
+  --line:#dfe3f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,34,51,.08);
+  --shadow-hover:0 16px 38px rgba(58,79,159,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+  text-decoration:none;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(58,79,159,.35);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;font-weight:700;color:var(--brand);cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    margin-left:0;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem .8rem .9rem}
+  .nav a{display:block;padding:.7rem .6rem;border-radius:8px}
+  .header-inner{position:relative}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 500px at 12% -10%,#dfe6ff 0%,transparent 60%),
+             radial-gradient(900px 480px at 95% 0%,#ffe6db 0%,transparent 58%),
+             linear-gradient(180deg,#f2f5ff 0%,#f7f8fd 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;gap:clamp(1.6rem,4vw,3rem);grid-template-columns:1.1fr .9fr;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  box-shadow:0 4px 14px rgba(58,79,159,.08);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 .hl{color:var(--brand);position:relative;white-space:nowrap}
+h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:linear-gradient(90deg,rgba(224,101,60,.28),rgba(224,101,60,.06));z-index:-1;border-radius:4px;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.9vw,1.08rem);max-width:46ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:12px;padding:.78rem 1.35rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(58,79,159,.28)}
+.btn-primary:hover{background:#324489;transform:translateY(-2px);box-shadow:0 14px 30px rgba(58,79,159,.34);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-3);transform:translateY(-2px);text-decoration:none}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stats div{min-width:88px}
+.stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(1.2deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:var(--ink-2);padding:.7rem .35rem .2rem}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{transform:none;max-width:520px}
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.section-tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+h2{font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.32;margin:.2rem 0 .7rem}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.panel:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c8d2f2}
+.panel p{color:var(--ink-2);margin:.35rem 0 0;font-size:.95rem}
+.panel .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.6rem;
+}
+
+/* roles */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.role-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.role-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.role-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.role-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.role-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.role-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.5rem}
+.tags span{font-size:.74rem;background:var(--brand-3);color:var(--brand);border-radius:6px;padding:.15rem .5rem;font-weight:700}
+.role-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.4rem .7rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3)}
+.mini-btn.liked{background:#fff1ea;border-color:var(--accent-2);color:var(--accent)}
+.mini-btn.saved{background:#eaf6ef;border-color:#9fd8ba;color:var(--ok)}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-2);background:#fff;font-size:.94rem;
+}
+.empty-note.show{display:block}
+
+/* scenes */
+.scene-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.scene{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:box-shadow .22s ease;
+}
+.scene:hover{box-shadow:var(--shadow-hover)}
+.scene img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.scene .scene-body{padding:1.1rem 1.2rem 1.3rem}
+.scene ol{margin:.6rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.93rem}
+.scene ol li{margin-bottom:.3rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),#e8ecfa)}
+.timeline li{position:relative;padding:0 0 1.5rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+.timeline .date{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+
+/* comments */
+.comment-area{display:grid;gap:1rem;grid-template-columns:1.15fr .85fr}
+@media (max-width:900px){.comment-area{grid-template-columns:1fr}}
+.comment-box,.faq-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-item{border-left:3px solid var(--brand-3);padding:.1rem 0 .1rem .8rem;margin-bottom:.9rem}
+.comment-item strong{font-size:.92rem}
+.comment-item time{font-size:.76rem;color:#8d94ab;margin-left:.4rem}
+.comment-item p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-2)}
+#moreComments{display:none}
+#moreComments.show{display:block}
+.faq-item{border-bottom:1px solid var(--line);padding:.85rem 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:0;cursor:pointer;
+  font-family:inherit;font-size:.97rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.15rem;font-weight:800;transition:transform .2s ease}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{display:none;margin:.6rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.faq-a.show{display:block}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#2f3f86 0%,#3a4f9f 55%,#5468c4 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.7rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:820px){.subscribe{grid-template-columns:1fr}}
+.subscribe h2{color:#fff;margin-top:0}
+.subscribe p{color:rgba(255,255,255,.86);margin:.4rem 0 0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;min-width:0;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;padding:.8rem 1rem;font-family:inherit;font-size:.95rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.72)}
+.sub-form input:focus{background:rgba(255,255,255,.2);outline:3px solid var(--accent-2);outline-offset:2px}
+.sub-form button{background:#fff;color:var(--brand);border:none;border-radius:12px;padding:.8rem 1.3rem;font-weight:800;cursor:pointer;font-family:inherit;transition:transform .18s ease}
+.sub-form button:hover{transform:translateY(-2px)}
+.form-msg{font-size:.86rem;margin-top:.7rem;color:#ffe2d5;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#171c30;color:#c3c9dd;padding:clamp(2rem,5vw,2.8rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c3c9dd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9aa3bd;margin:.3rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b94ae;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(58,79,159,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1d2233;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;opacity:0;visibility:hidden;
+  transition:all .25s ease;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  max-width:min(90vw,420px);text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"同桌h1v1",
+  "alternateName":"同桌h1v1青春校园剧情互动",
+  "url":"https://www.tongzhuo-h1v1.example/",
+  "inLanguage":"zh-CN",
+  "description":"同桌h1v1是面向青春校园题材的1v1剧情互动品牌，提供同桌对话剧情、角色档案、场景玩法与玩家投稿。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"同桌h1v1",
+    "logo":{
+      "@type":"ImageObject",
+      "url":"https://www.tongzhuo-h1v1.example/logo.png"
+    }
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tongzhuo-h1v1.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="同桌h1v1 品牌首页">
+      <span class="logo-mark" aria-hidden="true">同</span>
+      同桌h1v1
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#scenes">场景玩法</a></li>
+        <li><a href="#journal">动态与更新</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿与订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>青春校园 · 双人同桌剧情</span>
+        <h1 id="heroTitle">同桌h1v1，让每一段<strong class="hl">课桌故事</strong>都有专属回应</h1>
+        <p class="lead">同桌h1v1专注青春校园题材的1v1剧情互动。这里没有喧闹的竞技，只有伏案时的一句悄悄话、被借走又被还回来的橡皮，以及那些被阳光拉长的午后。进入教室，选一位同桌，把课堂里没说完的话继续讲下去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">查看角色档案</a>
+          <a class="btn btn-ghost" href="#scenes">了解场景玩法</a>
+        </div>
+        <div class="stats">
+          <div><strong>36+</strong><span>同桌角色线</span></div>
+          <div><strong>120+</strong><span>可选剧情节点</span></div>
+          <div><strong>18万</strong><span>累计互动次数</span></div>
+          <div><strong>4.8</strong><span>玩家综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="午后教室里并排而坐的同桌与摊开的课本，阳光透过窗户照在课桌上" width="900" height="675" loading="eager" decoding="async">
+        <figcaption>同桌h1v1 · 课堂场景示意图：一张课桌、两个人、一段需要认真作答的青春。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Brand Concept</span>
+        <h2 id="aboutTitle">同桌h1v1是什么：一场关于“近距离”的剧情实验</h2>
+        <p>我们把“同桌”这个词拆开来看，它既是一种座位关系，也是一种持续互动的关系。同桌h1v1围绕这种关系搭建1v1剧情结构，把每一次对话、每一个小动作、每一次沉默都变成可以推进的段落。</p>
+      </div>
+      <div class="about-grid">
+        <article class="panel">
+          <div class="ico" aria-hidden="true">一</div>
+          <h3>1v1 的专注结构</h3>
+          <p>同一时间只面向一位同桌展开叙事。没有群聊式的信息噪声，所有选择都直接指向你们两个人的关系变化，让每次回复都具备明确的重量。</p>
+        </article>
+        <article class="panel">
+          <div class="ico" aria-hidden="true">二</div>
+          <h3>课堂节奏的合理还原</h3>
+          <p>按早自习、正课、午休、放学四个时段切分剧情，每个时段有独立的对话目标，避免拖沓，也让校园生活的时间感自然浮现。</p>
+        </article>
+        <article class="panel">
+          <div class="ico" aria-hidden="true">三</div>
+          <h3>可选择的性格动机</h3>
+          <p>面对同一件事，你可以是转笔的调侃者、低声提醒的照顾者，也可以是递纸条的调皮同伙。选择会影响同桌的回应方式与后续剧情走向。</p>
+        </article>
+        <article class="panel">
+          <div class="ico" aria-hidden="true">四</div>
+          <h3>玩家共创的剧本池</h3>
+          <p>我们长期开放投稿入口，玩家的真实记忆会变成公共剧本。被采纳的故事会标注来源，并进入后续版本的剧情更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Character Files</span>
+        <h2 id="rolesTitle">同桌h1v1 角色档案：挑选你的课桌搭档</h2>
+        <p>每位同桌都有独立的性格构成、说话习惯与关系曲线。使用下方标签筛选，找到与你气场相合的那一位。点击卡片上的“赞一下”或“收藏”会立即记录你的偏好。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="角色类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="quiet" aria-pressed="false">安静学霸</button>
+        <button class="chip" data-filter="sunny" aria-pressed="false">阳光运动</button>
+        <button class="chip" data-filter="arts" aria-pressed="false">文艺气质</button>
+        <button class="chip" data-filter="mischief" aria-pressed="false">调皮捣蛋</button>
+      </div>
+
+      <div class="role-grid" id="roleGrid">
+        <article class="role-card" data-cat="quiet">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=640&q=70" alt="戴着细框眼镜的安静同桌正在笔记本上整理公式" width="640" height="440" loading="lazy" decoding="async">
+          <div class="role-body">
+            <h3>沈书意 · 安静学霸</h3>
+            <p>永远把草稿纸折成四格，从不浪费空白。她说话轻，但每句都能把题目讲透。跟她同桌，你会不自觉地开始整理笔记。</p>
+            <div class="tags"><span>理性</span><span>耐心</span><span>清晨型</span></div>
+            <div class="role-actions">
+              <button class="mini-btn like" data-name="沈书意" aria-label="为沈书意点赞">赞一下 <em>128</em></button>
+              <button class="mini-btn save" data-name="沈书意" aria-label="收藏沈书意">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="sunny">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=640&q=70" alt="背着球包的阳光同桌在走廊窗口边回头笑" width="640" height="440" loading="lazy" decoding="async">
+          <div class="role-body">
+            <h3>陆行舟 · 阳光运动</h3>
+            <p>校队短跑第三棒，课间总在走廊尽头倒水。他会把训练服披在你椅背上，也会在你想打瞌睡时悄悄替你挡一下老师的视线。</p>
+            <div class="tags"><span>活力</span><span>直率</span><span>午后型</span></div>
+            <div class="role-actions">
+              <button class="mini-btn like" data-name="陆行舟" aria-label="为陆行舟点赞">赞一下 <em>164</em></button>
+              <button class="mini-btn save" data-name="陆行舟" aria-label="收藏陆行舟">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="arts">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=640&q=70" alt="文艺气质的同桌在窗边翻看一本旧诗集" width="640" height="440" loading="lazy" decoding="async">
+          <div class="role-body">
+            <h3>林予白 · 文艺气质</h3>
+            <p>书包侧袋常年插着一支画笔，笔记本边缘写满不成句的短语。他会在你心情低落时递来一张只有两行字的纸条。</p>
+            <div class="tags"><span>敏感</span><span>含蓄</span><span>黄昏型</span></div>
+            <div class="role-actions">
+              <button class="mini-btn like" data-name="林予白" aria-label="为林予白点赞">赞一下 <em>97</em></button>
+              <button class="mini-btn save" data-name="林予白" aria-label="收藏林予白">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role-card" data-cat="mischief">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=640&q=70" alt="调皮捣蛋的同桌在课桌下偷偷传纸条" width="640" height="440" loading="lazy" decoding="async">
+          <div class="role-body">
+            <h3>周小驰 · 调皮捣蛋</h3>
+            <p>课桌抽屉里永远有吃不完的糖，也永远藏着上一节课没传出去的纸条。他的目标是让每一节课都出现一点意外。</p>
+            <div class="tags"><span>幽默</span><span>行动派</span><span>随机型</span></div>
+            <div class="role-actions">
+              <button class="mini-btn like" data-name="周小驰" aria-label="为周小驰点赞">赞一下 <em>211</em></button>
+              <button class="mini-btn save" data-name="周小驰" aria-label="收藏周小驰">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">当前筛选条件下没有匹配的同桌档案，试试切换到“全部”查看完整名单。</p>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Scenes &amp; Play</span>
+        <h2 id="scenesTitle">同桌h1v1 场景玩法：把一天拆成四段对话</h2>
+        <p>一天很长，但真正属于同桌的时间其实很短。我们把它们拆成四个可进入的场景，每个场景都有明确的开场与收束，你可以随时停下，也可以反复重来。</p>
+      </div>
+      <div class="scene-list">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="清晨教室里整洁的课桌与黑板，早自习前的安静时刻" width="800" height="450" loading="lazy" decoding="async">
+          <div class="scene-body">
+            <h3>早自习 · 借一支笔的开场</h3>
+            <p>教室还没有完全醒来，窗外有晨跑队的口号声。你的笔没墨了，桌那头的同桌正低着头。这一分钟要如何开口，决定了一整天的距离。</p>
+            <ol>
+              <li>选择开口方式：直接借、轻轻敲桌、写下纸条</li>
+              <li>观察同桌递笔时的细节反应</li>
+              <li>回应对方的试探性提问</li>
+            </ol>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=70" alt="课堂上同桌两人共用一本摊开的练习册在低声讨论" width="800" height="450" loading="lazy" decoding="async">
+          <div class="scene-body">
+            <h3>正课中 · 被老师点名的那一刻</h3>
+            <p>黑板上的题目写了两行，老师忽然抬手指向你的位置。同桌用笔尖在纸上飞快地写了几个字，你只来得及看一半。</p>
+            <ol>
+              <li>判断是否相信纸条上的答案</li>
+              <li>决定要不要替同桌接话</li>
+              <li>课后如何解释刚才的默契</li>
+            </ol>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="午休时分两名学生在校园长椅上分享食物与聊天" width="800" height="450" loading="lazy" decoding="async">
+          <div class="scene-body">
+            <h3>午休 · 便利店门口的那份分享</h3>
+            <p>走廊尽头有风，围栏外的树影晃得很慢。同桌把刚买的饭团掰成两半，一半递给你，另一半还捏在手里。</p>
+            <ol>
+              <li>接受或推辞这份分享</li>
+              <li>聊起早上没说完的话题</li>
+              <li>约定放学后的同一路线</li>
+            </ol>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=800&q=70" alt="傍晚放学后的校园走廊，夕阳照着空荡的教室门" width="800" height="450" loading="lazy" decoding="async">
+          <div class="scene-body">
+            <h3>放学后 · 值日表上的最后一格</h3>
+            <p>黑板擦的灰落了一地，教室只剩你们两个。值日表上，你们的名字被安排在相邻的两格，像一句没写完的句子。</p>
+            <ol>
+              <li>决定谁先擦黑板</li>
+              <li>处理那本被遗落在抽屉里的笔记</li>
+              <li>为今天留下一句收尾的对白</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Updates</span>
+        <h2 id="journalTitle">同桌h1v1 动态与版本更新</h2>
+        <p>我们按双周节奏推送内容更新，也记录每一次调整背后的考虑。以下时间线帮助你了解同桌h1v1当前的进展。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="date">2026.11.28</span>
+          <h3>秋季篇上线：新增“窗边座位”剧情分支</h3>
+          <p>针对安静学霸与文艺气质两类同桌，补充了清晨与黄昏两个时段的专属对话。玩家在选择借笔方式后，会收到更强的语气反馈。</p>
+        </li>
+        <li>
+          <span class="date">2026.11.14</span>
+          <h3>角色档案扩充至 36 条</h3>
+          <p>本轮新增 8 位同桌，覆盖不同年级与班主任风格。新增的“随机型”性格会让同一段对话在不同周目里出现三种不同走向。</p>
+        </li>
+        <li>
+          <span class="date">2026.10.31</span>
+          <h3>投稿通道开放，首批玩家剧本完成评估</h3>
+          <p>我们收到了大量关于同桌日常的投稿，其中 12 篇进入改写流程。入选作品的作者将在剧本章节中署名，并获得内容更新通知。</p>
+        </li>
+        <li>
+          <span class="date">2026.10.17</span>
+          <h3>交互节奏优化：缩短等待与提示改写</h3>
+          <p>针对午休场景的过长等待问题，我们压缩了中间叙述段落，让节奏更接近真实课间十分钟，同时保留必要的氛围描写。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- COMMENTS + FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Q&amp;A &amp; Voice</span>
+        <h2 id="faqTitle">玩家声音与常见问答</h2>
+        <p>关于同桌h1v1的使用方式、剧情节奏与投稿规则，这里集中解答。你也可以展开查看其他玩家留下的真实体验记录。</p>
+      </div>
+      <div class="comment-area">
+        <div class="comment-box">
+          <h3 style="margin-top:0">玩家体验记录</h3>
+          <div class="comment-item">
+            <strong>夏末的橡皮</strong><time datetime="2026-11-30">11月30日</time>
+            <p>最喜欢正课中被点名那段。明明只是一次借笔，结果被同桌的纸条救了一命，那一节课真的紧张又开心。</p>
+          </div>
+          <div class="comment-item">
+            <strong>走廊尽头的风</strong><time datetime="2026-11-25">11月25日</time>
+            <p>值日表那一格写得太准了。放学后只剩两个人的教室，安静得能听到粉笔灰落地的声音，收尾那句对白我反复看了三遍。</p>
+          </div>
+          <div id="moreComments">
+            <div class="comment-item">
+              <strong>三号窗台的猫</strong><time datetime="2026-11-19">11月19日</time>
+              <p>挑了调皮捣蛋型同桌，本来只想轻松一点，结果午休那段聊得很认真。原来吵闹的人也有安静的时候。</p>
+            </div>
+            <div class="comment-item">
+              <strong>草稿纸四格</strong><time datetime="2026-11-12">11月12日</time>
+              <p>建议给早自习借笔那里再增加一种选项。我真的很想直接把整张草稿纸推过去，什么都不说。</p>
+            </div>
+          </div>
+          <button class="btn btn-ghost" id="toggleComments" style="margin-top:1rem" aria-expanded="false">展开更多体验</button>
+        </div>
+
+        <div class="faq-box">
+          <h3 style="margin-top:0">常见问答</h3>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">同桌h1v1 的“1v1”具体指什么？</button>
+            <div class="faq-a">指同一时间只与一位同桌建立剧情关系。所有对话、动作与选择都围绕这一个人展开，不引入多人并行线，因此每次互动的因果关系更清晰。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">每段剧情需要多长时间？</button>
+            <div class="faq-a">单个场景通常在 6 至 12 分钟之间，一个完整日历时段的四场景组合约为半小时。你可以随时中断，进度会按场景节点保存。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何提交自己的同桌故事？</button>
+            <div class="faq-a">在“投稿与订阅”区域留下你的联络邮箱与故事要点即可。我们会在一周内回复，入选内容会经过改写并与原作者确认细节。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">内容适合什么样的读者？</button>
+            <div class="faq-a">同桌h1v1面向偏好校园日常与青春叙事的读者，内容以对话和细节描写为主，节奏温和，不含激烈冲突情节。</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">收藏和点赞会保存在哪里？</button>
+            <div class="faq-a">在当前页面内即时记录，点击后有明确的状态变化。清除浏览器数据或刷新页面后，记录可能需要重新标记。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">把讲不完的同桌故事，交给我们续写</h2>
+          <p>留下邮箱，订阅双周更新提醒：新角色上线、场景追加、投稿入选名单都会第一时间通知。我们也欢迎你直接投稿，写一段只有你和同桌才懂的小事。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="请输入常用邮箱" autocomplete="email" required>
+          <button type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>同桌h1v1</h4>
+        <p>专注青春校园 1v1 剧情互动的品牌站点。我们相信课桌上的距离，是青春里最值得被认真对待的一段距离。每一段同桌h1v1的故事，都从一次简单的开口开始。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#scenes">场景玩法</a></li>
+          <li><a href="#journal">动态与更新</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#roles">同桌h1v1角色</a></li>
+          <li><a href="#scenes">1v1剧情场景</a></li>
+          <li><a href="#journal">校园互动更新</a></li>
+          <li><a href="#join">玩家投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 同桌h1v1 · 青春校园剧情互动</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---- role filter ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.role-card'));
+  var emptyNote = document.getElementById('emptyNote');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = (cat === 'all') || card.getAttribute('data-cat') === cat;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* ---- like / save ---- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var em = btn.querySelector('em');
+      var n = parseInt(em.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        em.textContent = n - 1;
+        showToast('已取消对「' + btn.getAttribute('data-name') + '」的点赞');
+      } else {
+        btn.classList.add('liked');
+        em.textContent = n + 1;
+        showToast('已为「' + btn.getAttribute('data-name') + '」点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-name');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏「' + name + '」');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '已收藏 ✓';
+        showToast('已收藏「' + name + '」');
+      }
+    });
+  });
+
+  /* ---- comments expand ---- */
+  var moreComments = document.getElementById('moreComments');
+  var toggleComments = document.getElementById('toggleComments');
+  toggleComments.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('show');
+    toggleComments.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleComments.textContent = open ? '收起体验记录' : '展开更多体验';
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var answer = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.classList.remove('show');
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      answer.classList.toggle('show', !open);
+    });
+  });
+
+  /* ---- subscribe form ---- */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，更新提醒将发送至 ' + val;
+    showToast('订阅成功，感谢关注同桌h1v1');
+    subForm.reset();
+  });
+
+  /* ---- back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
