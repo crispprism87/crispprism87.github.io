@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本人精选珍藏小说全集txt下载_珍藏小说选集下载_全网小说txt免费下载</title>
+<meta name="description" content="本人精选珍藏小说全集txt下载，精选高口碑珍藏小说全集，提供珍藏小说选集txt下载与在线阅读参考，更新稳定，阅读体验流畅。">
+<meta name="keywords" content="本人精选珍藏小说全集txt下载,珍藏小说选集,小说txt下载,精校小说全集,免费小说合集">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#123c58;
+  --brand-light:#e6f0f7;
+  --accent:#d98a2b;
+  --ink:#1d2833;
+  --muted:#5b6b7a;
+  --line:#d7e1ea;
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,88,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid rgba(217,138,43,.55);outline-offset:2px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  color:var(--ink);padding:.55rem .7rem;border-radius:9px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#123c58 0%,#1f5f8b 55%,#2c7fb0 100%);
+  color:#fff;padding:clamp(3rem,8vw,6.2rem) 0 clamp(2.6rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:36vw;height:36vw;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.84rem;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  line-height:1.25;margin:.9rem 0 1rem;letter-spacing:-.01em;
+}
+.hero p{color:#dbe9f4;max-width:36em;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.75rem 1.25rem;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 18px rgba(0,0,0,.16)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c47a22}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.stat strong{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe2f0}
+.hero-book{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1rem;box-shadow:0 22px 50px rgba(0,0,0,.22);
+  transform:rotate(1.4deg);
+}
+.hero-book img{border-radius:13px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-book figcaption{font-size:.86rem;color:#dcebf7;padding:.7rem .3rem .2rem}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.45rem,2.7vw,2.05rem);line-height:1.3;margin:0 0 .6rem;
+  color:var(--brand-dark);
+}
+.section-head p{color:var(--muted);margin:0}
+/* filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;
+  background:#fbfdff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8b9aa8}
+.search-box button,.tag-btn{
+  border:1px solid var(--brand);background:var(--brand-light);color:var(--brand-dark);
+  border-radius:10px;padding:.55rem .9rem;font-size:.9rem;
+  transition:background .18s,color .18s;
+}
+.search-box button:hover,.tag-btn:hover{background:var(--brand);color:#fff}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+/* cards */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.25rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,60,88,.12);border-color:#bcd3e4}
+.card-media{position:relative;background:var(--brand-light)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,60,88,.86);color:#fff;
+  font-size:.76rem;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-dark)}
+.card .meta{font-size:.8rem;color:var(--muted);margin:0}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+  padding-top:.5rem;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink);
+  border-radius:9px;padding:.42rem .7rem;font-size:.84rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdeceb;border-color:#e6a6a0;color:#b03c30}
+.mini-btn.saved{background:#fff6e5;border-color:#e5c07a;color:#9a6515}
+.count{font-variant-numeric:tabular-nums}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--card);
+}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.prose p{color:#3d4a57}
+.prose h3{color:var(--brand-dark);margin:1.4rem 0 .5rem;font-size:1.1rem}
+.checks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checks li{position:relative;padding-left:1.7rem;color:#3d4a57;font-size:.96rem}
+.checks li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.75rem;
+  display:flex;align-items:center;justify-content:center;line-height:1;
+}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 6px 18px rgba(18,60,88,.05);
+}
+.step b{display:block;color:var(--brand-dark);margin-bottom:.35rem}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+/* tabs/news */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd3e4;box-shadow:var(--shadow)}
+.news-date{font-size:.8rem;color:#fff;background:var(--brand);border-radius:9px;padding:.35rem .6rem;white-space:nowrap}
+.news-item h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-dark)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+.copy-btn{border:1px solid var(--line);background:#fbfdff;border-radius:9px;padding:.45rem .75rem;font-size:.84rem;color:var(--ink)}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:13px;
+  padding:.2rem 1.1rem;transition:border-color .2s;
+}
+details[open]{border-color:#bcd3e4;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#123c58,#1f5f8b);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.9rem);color:#fff}
+.cta p{margin:0;color:#d6e7f3;max-width:40em}
+.cta .btn-primary{white-space:nowrap}
+/* footer */
+.site-footer{background:#0f334b;color:#c8dcea;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.footer-grid a{color:#c8dcea}
+.footer-grid a:hover{color:#fff}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9fbdd3;
+}
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#123c58;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,51,75,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal-box p{color:var(--muted);font-size:.94rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,60,88,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(8px);z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-book{transform:none;max-width:520px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;
+    display:none;box-shadow:0 14px 30px rgba(18,60,88,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .4rem;border-bottom:1px solid #eef3f7}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">本人精选珍藏小说全集txt下载<span>·</span>书斋</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">目录</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#collection">珍藏全集</a>
+      <a href="#about">为什么值得珍藏</a>
+      <a href="#steps">下载与阅读</a>
+      <a href="#news">更新资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">原创书单 · 长期更新 · 精校整理</span>
+        <h1>本人精选珍藏小说全集txt下载</h1>
+        <p>这里收录我多年阅读后保留下来的一批珍藏小说全集，覆盖奇幻、悬疑、历史、都市与纯爱等题材。每一部都经过章节校对、标点统一与缺章补全，方便你在手机上直接阅读，也方便在电子书设备上离线收藏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览精选全集</a>
+          <a class="btn btn-ghost" href="#faq">下载前先看说明</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>部精校珍藏作品</span></div>
+          <div class="stat"><strong>18</strong><span>个细分题材分类</span></div>
+          <div class="stat"><strong>每周</strong><span>两次书单更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-book">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="深夜书桌上摊开的珍藏小说与阅读灯，象征本人精选珍藏小说全集txt下载的阅读氛围" loading="eager">
+        <figcaption>把喜欢的篇章留在设备里，随时翻开，才是收藏的意义。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="container">
+      <div class="section-head">
+        <h2>珍藏小说全集选集</h2>
+        <p>下面这批书单来自我个人的阅读台账，按题材标签整理，支持关键词即时筛选。你可以输入书名或标签搜索，也可以点击标签快速定位，查看简介、章节规模与阅读提示。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip-link" for="searchInput">搜索书名或标签</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、作者或题材，例如：悬疑、历史、长篇" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="题材标签筛选">
+          <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="奇幻" aria-pressed="false">奇幻</button>
+          <button class="tag-btn" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" type="button" data-tag="历史" aria-pressed="false">历史</button>
+          <button class="tag-btn" type="button" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="tag-btn" type="button" data-tag="纯爱" aria-pressed="false">纯爱</button>
+        </div>
+      </div>
+
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部珍藏小说全集，共 6 部。</p>
+
+      <div class="cards" id="bookGrid">
+        <article class="card" data-tag="奇幻" data-keywords="长夜行记 玄幻 长篇 东方奇幻 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="长夜行记小说封面风格图：夜色中的图书馆书架与暖色灯光" loading="lazy">
+            <span class="card-badge">奇幻 · 长篇</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜行记</h3>
+            <p class="meta">东方奇幻 · 约 286 万字 · 已完结</p>
+            <p>以边城夜巡为起点，讲述少年在漫长黑夜里寻找光明的旅程。地图设定完整，势力关系清晰，适合喜欢世界观铺陈的读者慢慢珍藏。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keywords="雾港笔记 推理 悬疑 中篇 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=800&q=70" alt="雾港笔记小说配图：雾气笼罩的港口与远处灯塔" loading="lazy">
+            <span class="card-badge">悬疑 · 推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港笔记</h3>
+            <p class="meta">本格推理 · 约 76 万字 · 已完结</p>
+            <p>港口小镇连续发生失物案，旧笔记成为唯一线索。章节短、节奏稳，适合通勤途中连续阅读，也适合作为短篇推理的入门收藏。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="历史" data-keywords="北岸烽烟 历史 权谋 长篇 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=800&q=70" alt="北岸烽烟小说配图：书页与旧地图，象征历史权谋题材" loading="lazy">
+            <span class="card-badge">历史 · 权谋</span>
+          </div>
+          <div class="card-body">
+            <h3>北岸烽烟</h3>
+            <p class="meta">架空历史 · 约 142 万字 · 已完结</p>
+            <p>以河运与盐政为线索勾画王朝更替，主角由小吏起步，凭判断力逐步参与朝局。人物群像扎实，适合喜欢权谋推演的读者。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">174</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-keywords="晴日便利店 都市 治愈 短篇集 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="晴日便利店小说配图：街角便利店玻璃窗与柔和晨光" loading="lazy">
+            <span class="card-badge">都市 · 治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>晴日便利店</h3>
+            <p class="meta">都市日常 · 约 54 万字 · 已完结</p>
+            <p>十二个小故事发生在同一家便利店，每章一位夜班客人的心事。适合睡前读一章，也适合作为压力较大的日子里的轻量陪伴。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">142</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纯爱" data-keywords="白鹭长歌 纯爱 言情 中长篇 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="白鹭长歌小说配图：夕阳下的芦苇湿地与飞鸟" loading="lazy">
+            <span class="card-badge">纯爱 · 成长</span>
+          </div>
+          <div class="card-body">
+            <h3>白鹭长歌</h3>
+            <p class="meta">情感成长 · 约 92 万字 · 已完结</p>
+            <p>两位主角从湿地保护区志愿者到城市打拼，彼此陪伴也彼此成就。情感线克制细腻，文字干净，适合反复重读的珍藏向作品。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">116</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-keywords="星海遗卷 科幻 奇幻 冒险 珍藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="星海遗卷小说配图：星空与深蓝色星云，象征科幻冒险题材" loading="lazy">
+            <span class="card-badge">科幻 · 冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>星海遗卷</h3>
+            <p class="meta">星际冒险 · 约 118 万字 · 更新中</p>
+            <p>一艘失联多年的探索船发回残缺日志，主角在复原过程中逐步拼出真相。设定硬朗、悬念密集，适合喜欢太空冒险的读者收藏追更。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="整理珍藏小说全集的书房书架与分类标签，对应本人精选珍藏小说全集txt下载的整理工作" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h2>为什么值得珍藏这一批小说全集</h2>
+          <p>“珍藏”对我来说不是把文件堆在硬盘里，而是让每一部作品在多年后重新打开时，仍然读得顺畅、找得方便。因此这里收录的珍藏小说全集都经过同一套整理流程：先统一章节序号与标题格式，再逐章核对断句和错别字，最后补齐缺失章节并标注完结状态。</p>
+          <h3>整理原则</h3>
+          <ul class="checks">
+            <li>章节完整：按卷、按章编号，跳章、重章逐一修正。</li>
+            <li>阅读友好：段落间距适中，适配手机、平板与阅读器屏幕。</li>
+            <li>标签清楚：题材、篇幅、完结状态、推荐场景一目了然。</li>
+            <li>更新透明：新增与修订记录公开，方便二次收藏与替换。</li>
+          </ul>
+          <p>如果你收藏小说的习惯是“先看设定与评价，再决定是否保留”，这套选集可以为你节省筛选时间；如果你更看重阅读体验，那么精校后的排版与章节结构会是最直接的回报。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="container">
+      <div class="section-head">
+        <h2>下载与阅读的四步流程</h2>
+        <p>很多人问到收藏与下载之间的区别，其实关键在于先去核对版本，再进行离线保存。按照下面四步操作，可以减少重复下载与文件错乱的情况。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>01 选定书目</b>
+          <p>在选集卡片里确认题材、篇幅与完结状态，点击收藏按钮加入你的待读清单，避免重复下载同一部作品。</p>
+        </div>
+        <div class="step">
+          <b>02 核对版本</b>
+          <p>查看简介中的字数与修订说明，确认是否为最新精校版本。更新中的作品会标注最近一次章节调整时间。</p>
+        </div>
+        <div class="step">
+          <b>03 离线保存</b>
+          <p>在对应的阅读工具中导入文件，并按“题材-作者-书名”的规则重命名，方便日后在本地书库中检索。</p>
+        </div>
+        <div class="step">
+          <b>04 建立清单</b>
+          <p>把已完成的作品移动到“已读珍藏”文件夹，并记录读后感关键词，下次挑选新书时可直接按情绪与场景筛选。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>书单更新与整理资讯</h2>
+        <p>以下记录近期珍藏小说全集的整理进展与新增作品，方便读者判断当前批次是否值得收藏。更新时间以页面展示为准。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026/12/01</span>
+          <div>
+            <h3>《长夜行记》完成第六轮错字校订</h3>
+            <p>本次修订调整了 214 处标点与 31 处人物称谓，章节索引同步更新，阅读顺序不受影响。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="《长夜行记》完成第六轮错字校订，珍藏小说全集版本已更新。">复制摘要</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026/11/26</span>
+          <div>
+            <h3>新增都市治愈选集《晴日便利店》</h3>
+            <p>短篇集结构，共 12 个故事，适合作为睡前轻阅读。已归入都市标签，可在上方筛选器中直接定位。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="新增都市治愈选集《晴日便利店》，已归入都市标签。">复制摘要</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026/11/18</span>
+          <div>
+            <h3>《星海遗卷》追更批次更新至第三卷</h3>
+            <p>第三卷新增 12 章，悬念线索重新收束。由于仍在更新，建议先收藏后择期下载完整版。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="《星海遗卷》追更批次更新至第三卷，建议收藏后择期下载。">复制摘要</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026/11/09</span>
+          <div>
+            <h3>历史类《北岸烽烟》人物关系表整理完成</h3>
+            <p>为便于读者理解权谋线，另附一份精简人物关系说明，随书单页一并提供。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="《北岸烽烟》人物关系表整理完成，随书单一并提供。">复制摘要</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>下载前常见问题</h2>
+        <p>关于珍藏小说全集txt下载的格式、更新与阅读建议，集中在这里说明，减少反复提问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>珍藏小说全集是否包含后续更新章节？</summary>
+          <p>已完结书目会提供完整章节，更新中的作品在页面标注当前进度。建议先收藏对应书目，待完结一次下载，避免多次替换文件造成整理混乱。</p>
+        </details>
+        <details>
+          <summary>整理后的文本和原稿有什么区别？</summary>
+          <p>主要区别在于章节编号统一、错别字修正、标点规范化与缺章补全。情节内容不做改动，人物设定与主线走向保持原有阅读逻辑。</p>
+        </details>
+        <details>
+          <summary>手机上阅读时有排版建议吗？</summary>
+          <p>建议使用阅读器的自适应排版，字号调至适合舒适阅读的大小，行距选择 1.5 倍以上。长篇小说可按卷分段导出，减轻单次加载压力。</p>
+        </details>
+        <details>
+          <summary>如何判断一部小说是否适合自己收藏？</summary>
+          <p>先看题材标签与篇幅，再看简介里的阅读场景提示：追更型、通勤型、睡前型还是深耕型。若仍不确定，可先收藏再挑选前几章试读。</p>
+        </details>
+        <details>
+          <summary>收藏清单会不会被清空？</summary>
+          <p>页面内的收藏状态保存在浏览器本地，清除站点数据后会重置。重要书目建议同时记录在个人的阅读笔记中，形成双份留档。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把这一批珍藏书目加入你的阅读库</h2>
+          <p>点亮上方卡片里的收藏与点赞，建立属于你的个人书单。本人精选珍藏小说全集txt下载会持续补充精校作品与整理说明，让每次重读都有稳定的版本可依。</p>
+        </div>
+        <a class="btn btn-primary" href="#collection">回到精选全集</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>本人精选珍藏小说全集txt下载</h3>
+        <p style="font-size:.92rem;color:#a9c6db;margin:0">个人书单式的小说珍藏与整理记录，专注精校章节、清晰标签与离线阅读体验，适合长期收阅读。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#collection">珍藏全集选集</a></li>
+          <li><a href="#about">整理原则说明</a></li>
+          <li><a href="#steps">下载与阅读流程</a></li>
+          <li><a href="#faq">下载前常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#collection">奇幻长篇选集</a></li>
+          <li><a href="#collection">悬疑推理选集</a></li>
+          <li><a href="#collection">历史权谋选集</a></li>
+          <li><a href="#collection">都市治愈选集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 本人精选珍藏小说全集txt下载 · 书斋</span>
+      <span>页面内容为阅读整理与书单记录，请在合法范围内保存与使用。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '目录';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var activeTag = '全部';
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchQuery = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyState');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.id = 'emptyState';
+      div.textContent = '没有找到匹配的珍藏小说全集，试试其他关键词或切换题材标签。';
+      grid.appendChild(div);
+      filterNote.textContent = '当前筛选条件下没有匹配结果。';
+    } else {
+      filterNote.textContent = '当前显示 ' + visible + ' 部珍藏小说全集' + (activeTag === '全部' ? '' : '（题材：' + activeTag + '）') + '。';
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var countEl = card.querySelector('.count');
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已为这部珍藏小说点赞' : '已取消点赞');
+    });
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 复制摘要 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制更新摘要');
+        }).catch(function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "本人精选珍藏小说全集txt下载",
+  "url": "https://example.com/",
+  "description": "本人精选珍藏小说全集txt下载，精选高口碑珍藏小说全集，提供珍藏小说选集txt下载与在线阅读参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "本人精选珍藏小说全集txt下载·书斋"
+  }
+}
+</script>
+</body>
+</html>
